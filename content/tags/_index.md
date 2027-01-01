@@ -1,5 +1,5 @@
 ---
-title: "Tags"
-description: "Topics covered and methods used in my research papers and courses."
+title: "Chủ đề"
+description: "Các chủ đề công nghệ, sự nghiệp và cuộc sống."
 layout: "terms"
 ---
